@@ -4,6 +4,8 @@
 
 Beacon runs on a Windows PC and turns your folders of films and shows into a library you can browse from the sofa. Your files stay where they are, and there is nothing to sign up for.
 
+![Beacon's home screen, with Continue Watching and Recently Added rows](screenshots/home.jpg)
+
 ## Download
 
 Get both files from the [latest release](../../releases/latest):
@@ -23,6 +25,18 @@ Get both files from the [latest release](../../releases/latest):
 - **Plays awkward files** by converting them as you watch, when a device can't play them directly.
 - **Unprotected Blu-ray ISO files and Blu-ray folders** play too.
 - **Never changes, moves or deletes your videos.**
+
+## Screenshots
+
+**Your movies, seven to a row on a TV**
+
+![The Movies page, showing rows of covers](screenshots/movies.jpg)
+
+**A film's own page, ready to carry on where you left off**
+
+![A film's page, with Resume, Start over, Mark watched and Change cover buttons](screenshots/film.jpg)
+
+The films shown are open movies from the [Blender Foundation and Blender Studio](https://studio.blender.org/films/), shared under [Creative Commons Attribution](https://creativecommons.org/licenses/by/4.0/) licences. They don't come with Beacon.
 
 ## What you need
 
