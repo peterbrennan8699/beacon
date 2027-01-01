@@ -70,7 +70,7 @@ Your file list, settings and what you watch stay on your PC. To find covers and 
 
 Beacon is free. If you enjoy it, a donation is welcome but never expected, and it doesn't unlock anything.
 
-**[Support Beacon on Ko-fi](https://ko-fi.com/becontv)**
+**[Support Beacon on Ko-fi](https://ko-fi.com/beacontv)**
 
 ## Problems and ideas
 
